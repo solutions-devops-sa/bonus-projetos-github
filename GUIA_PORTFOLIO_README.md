@@ -1,4 +1,4 @@
-# Como Transformar Seu Projeto Guiado em Portfólio de Verdade (README.md Claro)
+# Como Transformar Seu Projeto Guiado em Portfólio de Verdade (README.md)
 
 > Conectado ao **Capítulo 4 (Mês 2 — Portfólio com Problemas Reais)** do E-Book *Mapa de Entrada em TI 2027*.
 
