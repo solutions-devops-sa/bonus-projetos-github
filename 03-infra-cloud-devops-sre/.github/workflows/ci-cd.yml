@@ -1,0 +1,42 @@
+# ============================================================================
+# PIPELINE CI/CD GUIADO — TRILHA 03 (DEVOPS, CLOUD & SRE)
+# Documentação oficial: https://docs.github.com/en/actions
+# ============================================================================
+
+name: CI-CD Lab Observabilidade
+
+on:
+  pull_request:
+    branches: ["main"]
+  push:
+    branches: ["main"]
+
+# TODO 1: Configure `permissions:` no nível mínimo necessário (ex.: contents: read)
+# seguindo o princípio do menor privilégio da documentação do GitHub Actions.
+
+jobs:
+  validate-and-smoke-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do código
+        uses: actions/checkout@v4
+
+      # TODO 2: Adicione etapa de verificação do app Python (ex.: python -m py_compile app/health_app.py)
+
+      # TODO 3: Adicione etapa de build da imagem Docker usando uma tag rastreável
+      # (ex.: commit SHA ${{ github.sha }}) em vez de apenas :latest.
+
+      # TODO 4: Suba o container no runner e execute um smoke test com `curl -f`
+      # validando HTTP 200 em /health e /ready, encerrando o container ao final.
+
+      # TODO 5: Adicione etapa `terraform fmt -check` e `terraform validate` na pasta iac/.
+
+  deploy-lab:
+    needs: validate-and-smoke-test
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      # TODO 6: Documente ou implemente o deploy controlado usando GitHub Environments
+      # e explique no runbook como reverter para a tag SHA anterior em caso de falha.
+      - name: Placeholder de deploy guiado
+        run: echo "TODO: configurar deploy controlado e validação pós-deploy."

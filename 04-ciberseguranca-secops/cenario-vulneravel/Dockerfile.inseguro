@@ -1,0 +1,21 @@
+# ============================================================================
+# DOCKERFILE INTENCIONALMENTE INSEGURO — EXERCÍCIO DE HARDENING (TRILHA 04)
+# Mapeie cada falha e crie uma versão endurecida em cenario-corrigido/Dockerfile
+# ============================================================================
+
+FROM node:latest
+
+USER root
+WORKDIR /app
+
+# Copia tudo sem .dockerignore (incluindo .git, .env locais, chaves e configs)
+COPY . .
+
+ENV NODE_ENV=development
+ENV DB_PASSWORD=EXEMPLO_FICTICIO_NAO_REAL_EM_IMAGEM
+
+RUN chmod -R 777 /app
+
+EXPOSE 80 22 5432
+
+CMD ["node", "index.js"]

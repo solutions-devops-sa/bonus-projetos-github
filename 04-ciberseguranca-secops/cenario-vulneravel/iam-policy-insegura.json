@@ -1,0 +1,12 @@
+{
+  "_comentario_educacional": "POLITICA INTENCIONALMENTE INSEGURA PARA EXERCICIO DE HARDENING IAM. A aplicacao precisa APENAS ler objetos em arn:aws:s3:::app-relatorios-prod/exports/* e enviar logs para o grupo /aws/app/relatorios-prod.",
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AcessoTotalTemporarioQueVirouPermanente",
+      "Effect": "Allow",
+      "Action": "*",
+      "Resource": "*"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "dataset": "pedidos_brutos",
+  "versao": "1.0",
+  "descricao": "Contrato de dados esperado para a camada tratada de pedidos.",
+  "colunas": {
+    "pedido_id": {
+      "tipo": "string",
+      "obrigatorio": true,
+      "unico": true,
+      "padrao": "^PED-[0-9]{4,}$"
+    },
+    "data_pedido": {
+      "tipo": "date",
+      "formato_alvo": "YYYY-MM-DD",
+      "obrigatorio": true
+    },
+    "cliente_id": {
+      "tipo": "string",
+      "obrigatorio": true
+    },
+    "canal": {
+      "tipo": "string",
+      "obrigatorio": true,
+      "valores_aceitos_normalizados": ["site", "app", "whatsapp"]
+    },
+    "categoria": {
+      "tipo": "string",
+      "obrigatorio": true,
+      "nota": "Registros sem categoria devem ser sinalizados ou enviados para quarentena conforme política documentada."
+    },
+    "quantidade": {
+      "tipo": "integer",
+      "obrigatorio": true,
+      "minimo_exclusivo": 0
+    },
+    "valor_unitario": {
+      "tipo": "decimal(10,2)",
+      "obrigatorio": true,
+      "minimo_exclusivo": 0
+    },
+    "status": {
+      "tipo": "string",
+      "obrigatorio": true,
+      "valores_aceitos_normalizados": ["pago", "pendente", "cancelado", "reembolsado"]
+    }
+  }
+}

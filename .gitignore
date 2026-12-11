@@ -1,0 +1,30 @@
+# Ambiente e Segredos (NUNCA versione segredos reais)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Node.js
+node_modules/
+npm-debug.log*
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Terraform / IaC
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Bancos locais e arquivos temporários
+*.sqlite
+*.db
+.DS_Store
+Thumbs.db

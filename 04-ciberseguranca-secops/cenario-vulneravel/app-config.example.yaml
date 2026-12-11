@@ -1,0 +1,36 @@
+# ============================================================================
+# CENÁRIO EDUCACIONAL INTENCIONALMENTE INSEGURO — NÃO USAR EM PRODUÇÃO
+# Todos os valores abaixo são FICTÍCIOS para exercício de auditoria SecOps.
+# ============================================================================
+
+app:
+  name: portal-relatorios-internos
+  environment: production
+  debug: true
+  expose_stack_trace: true
+  tls_enabled: false
+
+network:
+  http_port: 80
+  admin_panel_allowed_cidr: "0.0.0.0/0"
+  database_allowed_cidr: "0.0.0.0/0"
+  database_port: 5432
+  cors_allowed_origins:
+    - "*"
+
+auth:
+  jwt_signing_secret: "EXEMPLO_FICTICIO_NAO_REAL_TROCAR_POR_COFRE_DE_SEGREDOS"
+  session_timeout_hours: 720
+  require_mfa_for_admin: false
+  max_login_attempts: 0
+
+database:
+  host: "db-prod.interno.local"
+  user: "postgres_superadmin"
+  password: "EXEMPLO_SENHA_FICTICIA_NAO_REAL_HARDCODED"
+  ssl_mode: "disable"
+
+logging:
+  level: "debug"
+  log_request_headers: true
+  log_authorization_token: true
