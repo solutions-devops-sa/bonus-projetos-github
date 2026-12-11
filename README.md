@@ -45,5 +45,5 @@ Escolha **apenas 1 trilha inicial** (a mesma que venceu na sua Matriz de Decisã
 ## Regra de Ouro (Capítulo 1 + Capítulo 4 + Capítulo 6)
 
 - **IA como apoio ao raciocínio, nunca como muleta:** se você não consegue explicar em 2 minutos por que uma linha ou regra existe, pause e revise a documentação oficial.
-- **Consciência de custo:** em projetos de nuvem/IA, use exclusivamente camadas gratuitas, limites de orçamento e **destrua os recursos ao terminar o laboratório**.
+- **Consciência de custo na nuvem (AWS, Google Cloud e Azure):** antes de subir qualquer laboratório online, leia obrigatoriamente o [Guia de Contas Gratuitas e Como Apagar Seus Labs](./GUIA_NUVEM_GRATUITA_E_LIMPEZA.md). Comece localmente, configure alertas de orçamento e **apague os recursos ao concluir o laboratório** (ex.: `terraform destroy`, excluir Resource Group no Azure ou excluir o Projeto de lab no GCP).
 - **Qualidade vence quantidade:** 1 projeto bem documentado, testado e explicado no método STAR vale mais do que 10 repositórios copiados de tutoriais.

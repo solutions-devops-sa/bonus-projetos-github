@@ -51,8 +51,9 @@ Resolva os `TODO` em cada arquivo lendo a documentação oficial correspondente:
 3. **Pipeline CI/CD (`.github/workflows/ci-cd.yml`):**
    - Consulte a documentação oficial do [GitHub Actions](https://docs.github.com/en/actions) (especialmente *permissions*, *secrets* e *environment protection*).
    - Implemente as etapas de: verificação de sintaxe/testes, build do container, validação do `health` em teste de fumaça (*smoke test*) e definição de rollback por tag/digest anterior.
-4. **Observabilidade e Consciência de Custo (`docs/runbook_custos_e_rollback.md`):**
-   - Documente como verificar logs estruturados, como acionar rollback em menos de 5 minutos e o comando exato de encerramento (`terraform destroy` / `docker compose down`) + alerta de orçamento na nuvem.
+4. **Observabilidade, Contas Gratuitas e Limpeza Pós-Lab (`docs/runbook_custos_e_rollback.md`):**
+   - Antes de criar qualquer recurso em **AWS, Google Cloud (GCP) ou Microsoft Azure**, leia obrigatoriamente o [Guia de Contas Gratuitas e Como Apagar Seus Labs](../GUIA_NUVEM_GRATUITA_E_LIMPEZA.md).
+   - Documente como verificar logs estruturados, como acionar rollback em menos de 5 minutos, como configurar o alerta de orçamento (Budget Alert) e o comando exato de encerramento (**`terraform destroy`**, exclusão de **Resource Group** no Azure, exclusão do **Projeto de lab** no GCP ou revisão de sobras na AWS) para **apagar tudo após o lab** e não deixar recursos cobrando à toa.
 
 ### Estrutura do Template
 

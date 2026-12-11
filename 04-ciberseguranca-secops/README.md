@@ -37,7 +37,7 @@ flowchart LR
 - **Cenário Corrigido (`cenario-corrigido/` — criado por você):** versões endurecidas dos três artefatos + `.dockerignore`.
 - **Relatório de Hardening (`relatorio/matriz_riscos_antes_depois.md`):** tabela estruturada com severidade, referência oficial, risco de negócio, correção aplicada e método de validação.
 
-> **Aviso de segurança:** todos os valores em `cenario-vulneravel/` são **placeholders fictícios** para fins estritamente educacionais em ambiente local. Nunca exponha credenciais reais em repositórios.
+> **Aviso de segurança e custos:** todos os valores em `cenario-vulneravel/` são **placeholders fictícios** para fins estritamente educacionais em ambiente local. Nunca exponha credenciais reais em repositórios. Caso decida testar políticas IAM ou configurações em conta gratuita de **AWS, Google Cloud ou Azure**, siga antes o [Guia de Contas Gratuitas e Como Apagar Seus Labs](../GUIA_NUVEM_GRATUITA_E_LIMPEZA.md) (ative MFA na conta root, configure alerta de orçamento e apague os recursos de lab ao finalizar).
 
 ---
 

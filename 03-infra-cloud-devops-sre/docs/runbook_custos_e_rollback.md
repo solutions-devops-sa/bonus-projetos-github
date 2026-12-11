@@ -12,7 +12,15 @@
 2. **Reversão:** _Como voltar imediatamente para a imagem identificada pela tag/SHA anterior?_
 3. **Validação pós-rollback:** _Como confirmar que o serviço voltou a responder `200 OK`?_
 
-## 3. Checklist Anti-Fatura (Obrigatório Após o Laboratório)
-- [ ] Alerta de orçamento configurado na conta de nuvem (se aplicável).
-- [ ] Nenhum recurso ocioso (VMs, Load Balancers, IPs públicos, bancos) deixado ligado.
-- [ ] Comando de encerramento testado e documentado (`terraform destroy` / `docker stop && docker rm`).
+## 3. Checklist Anti-Fatura — Como Apagar o Lab (Obrigatório Após Testar)
+
+> Consulte o passo a passo completo por provedor em [GUIA_NUVEM_GRATUITA_E_LIMPEZA.md](../../GUIA_NUVEM_GRATUITA_E_LIMPEZA.md).
+
+- [ ] **Evidências salvas antes de apagar:** prints, logs e `README.md` atualizados (não precisa deixar o lab ligado 24/7 para mostrar no portfólio).
+- [ ] **Alerta de orçamento ativo** antes do lab (AWS Budgets / GCP Billing Budgets / Azure Cost Management Budgets).
+- [ ] **Recursos destruídos via código:** `terraform destroy` (ou `docker stop && docker rm`) executado sem erros.
+- [ ] **Limpeza de nível superior concluída:**
+  - **Azure:** Resource Group exclusivo do lab excluído (`az group delete`).
+  - **Google Cloud (GCP):** Projeto exclusivo do lab encerrado (`gcloud projects delete`).
+  - **AWS:** Verificado no Tag Editor/Console que não sobraram instâncias EC2, NAT Gateways, Load Balancers, discos EBS, snapshots ou Elastic IPs soltos.
+- [ ] **Conferência em 24 horas:** painel de faturamento revisado no dia seguinte confirmando custo diário zerado.
